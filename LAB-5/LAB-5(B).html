@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <form>
+        <fieldset>  
+    <legend><H1>Covid 19 Vaccine Registration Form</H1></legend>
+        <table align="center" cellpadding="10px">
+        
+        <center>
+        <img  src="download.jpg">
+        </center>
+
+        <tr align="center">
+        <td><label id="firstname">Fisrt Name </label></td>
+        <td><input type="text" id="firstname" placeholder="Enter Your Firstname"required></td>
+        </tr>
+
+        <tr align="center">
+        <td><label id="lastname">Last Name </label></td>
+        <td><input type="text" id="lastname" placeholder="Enter Your LastName"required></td>
+        </tr>
+
+        <tr align="center">
+        <td><label id="aadhar">Aadhar Number No</label></td>
+        <td><input type="number" id="aadhar" placeholder="Enter Your Aadhar no" pattern="[0-9]{12}"required></td>
+        </tr>
+
+        <tr align="center">
+        <td><label for="vaccine">Vaccine Name</label></td>
+        <td>
+            <select id="vaccine" name="vaccine" required>
+            <option value="" disabled selected>Select Vaccine</option>
+            <option value="Covaxin">Covaxin</option>
+            <option value="CovidShield">CovidShield</option>
+            <option value="Other">Other</option>
+            </select>
+        </td>
+        </tr>
+
+        <tr align="center">
+        <td><label for="center">Center Name</label></td>
+        <td>
+            <select id="center" name="center" required>
+            <option value="" disabled selected>Select Center</option>
+            <option value="Mavdi">Mavdi</option>
+            <option value="Nana Mova">Nana Mova</option>
+            <option value="Vavdi">Vavdi</option>
+            <option value="Other">Other</option>
+            </select>
+        </td>
+        </tr>
+
+
+        <tr align="center">
+        <td><label id="dod">Date of Dose</label></td>
+        <td><input type="date"id="dod" required>
+        </tr>
+
+        <tr align="center">
+        <td><label id="Doseno">Dose Number No</label></td>
+        <td><input type="number" id="Doseno" placeholder="Enter Your Dose no" pattern="[0-9]{1}"required></td>
+        </tr>
+
+        <tr align="center">
+            <td align="Right"><input type="submit" value="click here"></td>
+            <td><input type="reset" value="Cencel"></td>
+        </tr>
+        </table>
+        </fieldst>
+    </form>
+</body>
+</html>

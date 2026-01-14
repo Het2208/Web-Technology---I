@@ -1,0 +1,29 @@
+<!-- 1. WAP to demonstrate callbacks in JavaScript. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Callback Demonstration</title>
+</head>
+<body>
+    <h1>Callback Demonstration</h1>
+    <script>
+        function fetchData(callback) {
+            document.write("Fetching data...<br>");
+            setTimeout(() => {
+                const data = { name: "John Doe", age: 30 };
+                callback(data);
+            }, 1000);
+        }
+
+        function processData(data) {
+            document.write("Processing data...<br>");
+            document.write(`Name: ${data.name}, Age: ${data.age}<br>`);
+        }
+
+        fetchData(processData);
+    </script>
+</body>
+</html>

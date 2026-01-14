@@ -1,0 +1,35 @@
+<!-- 2.  Write an HTML snippet with CSS for following effects: (B) 
+a. Link after visited red color before visited orange color  -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+            a{
+                color: blue;
+                text-decoration: none;
+                text-align: center;
+            }
+            
+            a:hover{
+                color: red;
+            }
+            
+            a:active{
+                color: green;
+            }
+
+            a:visited{
+                color:rgb(146, 196, 20);
+                text-decoration: dotted;
+            }
+    </style>
+</head>
+<body>
+    <a href="https://www.google.com">google</a>
+</body>
+</html>

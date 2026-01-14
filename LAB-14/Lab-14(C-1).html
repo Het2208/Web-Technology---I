@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Sort</title>
+</head>
+<body>
+    <script>
+
+        var n = parseInt(prompt("Enter a size of array"));
+        let arr=[n];
+
+        
+        for(let i=0;i<n;i++){
+            arr[i] = parseInt(prompt("Enter a elemet "+(i)));
+        }
+
+        function quickSort(arr) {
+            if (arr.length <= 1) {
+                return arr;
+            }
+
+            const pivot = arr[0];
+            const left = [];
+            const right = [];
+
+            for (let i = 1; i < arr.length; i++) {
+                if (arr[i] < pivot) {
+                    left.push(arr[i]);
+                } else {
+                    right.push(arr[i]);
+                }
+            }
+
+            return quickSort(left).concat(pivot, quickSort(right));
+        }
+        document.write("Sorted array : " +  quickSort(arr));
+        
+    </script>
+</body>
+</html>

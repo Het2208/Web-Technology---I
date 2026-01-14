@@ -1,0 +1,28 @@
+<!-- 4. WAP in JavaScript to print the GCD of two number. (A)  -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <script>
+        var n1=parseInt(prompt("Enter a number 1"));
+        var n2=parseInt(prompt("Enter a number 2"));
+
+        while(n1!=n2){
+            if(n1<n2){
+                n2-=n1;
+            }
+            else{
+                n1-=n2;
+            }
+        }
+
+       alert("GCD="+n1);
+       
+    </script>
+</body>
+</html>

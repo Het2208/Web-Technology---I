@@ -1,0 +1,96 @@
+<!-- 1.  WAP to create a basic graphical Calculator using HTML and JavaScript.(A) -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        table{
+            margin-top: 50px;
+            background-color: white;
+        }
+        button{
+            background-color: white;
+            border: none;
+            text-align: center;
+            font-size: 30px;
+        }
+        input{
+            width: 250px;
+            height: 25px;
+        }
+    
+
+    </style>
+</head>
+<body>
+    <table align="center" border="1px"cellpadding="10px" cellspacing="5px">
+        <tr>
+            <td colspan="4"><input type="text" id="display" disabled></td>
+        </tr>
+
+        <tr>
+            <td><button onclick="Removelast()" id="Clear">C</button></td>
+            <td><button onclick="ClearDisplay()" id ="AC">AC</button></td>
+            <td><button onclick="Append('%')" id ="percent">%</button></td>
+            <td><button  onclick="Append()" id="divide">/</button></td>
+        </tr>
+
+        <tr>
+            <td><button  onclick="Append('7')" id ="7">7</button></td>
+            <td><button  onclick="Append('8')" id ="8">8</button></td>
+            <td><button  onclick="Append('9')" id ="9">9</button></td>
+            <td><button  onclick="Append('*')" id="*">*</button></td>
+        </tr>
+
+        <tr>
+            <td><button  onclick="Append('4')" id ="4">4</button></td>
+            <td><button  onclick="Append('5')" id ="5">5</button></td>
+            <td><button  onclick="Append('6')" id ="6">6</button></td>
+            <td><button onclick="Append('-')"  id="-">-</button></td>
+        </tr>
+
+        <tr>
+            <td><button onclick="Append('1')"  id ="1">1</button></td>
+            <td><button onclick="Append('2')"  id ="2">2</button></td>
+            <td><button onclick="Append('3')"  id ="3">3</button></td>
+            <td><button onclick="Append('+')"  id="+">+</button></td>
+        </tr>
+
+        <tr>
+            <td><button  onclick="Append('0')" id ="0">0</button></td>
+            <td><button  onclick="Append('00')"  id="00">00</button></td>
+            <td><button  onclick="Append('.')" id =".">.</button></td>
+            <td><button  onclick="result()" id="=">=</button></td>
+        </tr>
+
+    </table>
+
+    <script>
+        function Append(ch){
+            document.getElementById('display').value += ch;
+        }
+
+        function ClearDisplay(){
+            document.getElementById('display').value = " ";
+        }
+
+        function Removelast(){
+            document.getElementById('display').value=document.getElementById('display').value.slice(0,-1);
+        }
+
+        function result(){
+            try{
+                document.getElementById('display').value = eval(document.getElementById('display').value)
+            }
+            catch{
+                document.getElementById('display').value = "Error"
+            }
+        }
+    </script>
+</body>
+</html>

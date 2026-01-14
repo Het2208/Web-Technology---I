@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Float Layout Example</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    .container {
+      margin: 5px;
+    }
+
+    /* --- Header --- */
+    .logo {
+      float: left;
+      width: 20%;
+      border: 2px solid orangered;
+      border-right: 2px solid purple;
+      padding: 5px;
+      text-align: center;
+    }
+
+    .link {
+      float: left;
+      width: 80%;
+      border: 2px solid blue;
+      padding: 5px;
+      text-align: left;
+    }
+
+    .link a {
+      margin: 0 10px;
+      color: blue;
+      font-weight: bold;
+    }
+
+    .sidebar {
+      float: left;
+      width: 25%;
+      border: 2px solid orangered;
+      min-height: 400px;
+      padding: 10px;
+    }
+
+    .sidebar button {
+      width: 90%;
+      margin: 10px;
+      padding: 10px;
+      border: 1px solid black;
+      background: white;
+    }
+
+    .content {
+      float: left;
+      width: 75%;
+      border: 2px solid green;
+      min-height: 400px;
+      padding: 10px;
+    }
+
+    /* --- Box Sections --- */
+    .top, .bottom {
+      overflow: hidden;
+      margin-top: 20px ;
+      padding:20px;
+      border: 2px solid purple;
+    }
+
+    .box1{
+      float: left;
+      width: 48%;
+      height: 100px;
+      margin: 10px;
+      border: 2px dotted red;
+    }
+
+    .box2{
+      float: left;
+      width: 31%;
+      height: 100px;
+      margin: 10px;
+      border: 2px dotted red;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="navigation" style="overflow: hidden;">
+      <div class="logo">
+        <p>Logo Here</p>
+      </div>
+      <div class="link">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+
+    <div class="sidebar">
+      <button>RESULT</button>
+      <button>APPLY</button>
+      <button>PLACEMENT</button>
+      <button>RECRUITMENT</button>
+      <button>NEWS</button>
+    </div>
+
+    <div class="content">
+      <div class="top">
+        <div class="box1"></div>
+        <div class="box1"></div>
+      </div>
+
+      <div class="bottom">
+        <div class="box2"></div>
+        <div class="box2"></div>
+        <div class="box2"></div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>

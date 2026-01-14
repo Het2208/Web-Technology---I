@@ -1,0 +1,44 @@
+<!-- Create  an  HTML  form  with  fields  like  Name,  Email,  and  Phone  Number  using  the 
+required attribute to ensure the user cannot submit without filling them. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1 align="center">HTML 5 Form 2</h1>
+    </header>
+    <main>
+    <form>
+        <fieldset>  
+        <legend><h1>Student registration</h1></legend>
+        <table align="center" cellpadding="9px">      
+        
+            <tr>
+            <td><label id="Fullname">Full Name </label></td>
+            <td><input type="text" name="Fullname" id="Fullname" placeholder="Enter Your Name" required></td>
+            </tr>
+
+            <tr>
+            <td><label id="Email">Email </label></td>
+            <td><input type="email" name="Email" id="Email" placeholder="Enter Your Email" email='[a-z 0-9]'required></td>
+            </tr>
+
+            <tr>
+            <td><label id="mobile">Mobile No</label></td>
+            <td><input type="tel" id="mobile" placeholder="Enter Your Mobile no" pattern="[0-9]{9}" required></td>
+            </tr>
+
+            <tr>
+            <td><input type="submit" value="Submit"></td>
+            <td align="right"><input type="reset" value="Reset"></td>
+            </tr>
+        </table>
+        </fieldset>
+    </form>
+    </main>
+</body>
+</html>

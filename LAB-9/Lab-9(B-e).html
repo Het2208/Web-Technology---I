@@ -1,0 +1,38 @@
+<!-- 2.  Write an HTML snippet with CSS for following effects: (B) 
+e. Add special style to an element when user mouse over it. -->
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+
+        <style>
+            p{
+                font-size: 25px;
+                margin: 20px;
+            }
+            p:hover{
+                background-color: coral;
+                border: 2px solid black;
+                font-size: 40px;
+            }
+            p:hover::selection{
+                    background-color: aquamarine;
+                }
+        </style>
+    </head>
+    <body>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias,
+            rerum cum. Labore, dicta quidem nostrum dolorem accusantium officia
+            quod assumenda sapiente. Veniam quidem qui facilis? Incidunt id
+            deserunt mollitia maxime!
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores
+            odit inventore iure consequatur delectus, odio sint quidem
+            distinctio veniam eligendi rerum eveniet iste veritatis explicabo
+            ipsa consequuntur molestiae est modi?
+        </p>
+    </body>
+</html>

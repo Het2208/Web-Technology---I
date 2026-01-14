@@ -1,0 +1,64 @@
+<!-- 1.  Demonstrate CSS3 Animation for the following layouts. -->
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+
+        <style>
+            *{
+                margin-top: 10px;
+            }
+            h1{
+                animation-name: Welcome;
+                animation-duration: 5s;
+                color: rgb(30, 182, 65);
+            }
+
+            @keyframes Welcome{
+                to{
+                    margin-left: 600px;
+                }
+                from{
+                    margin-left: -20px;
+                }
+            }
+
+            p{
+                text-align: center;
+                font-size: 30px;
+            }
+            a{
+                 text-decoration: none;
+                animation-name: linkmove;
+                animation-duration: 5s;
+                animation-iteration-count: infinite;
+            }
+
+            @keyframes linkmove{
+                0%{
+                    margin: 10px;
+                }
+                50%{
+                    margin: -10px;
+                    margin: 1450px;
+                }
+                100%{
+                    margin: 1450px;
+                    margin: 10px;
+                }
+            }
+        </style>
+    </head>
+
+    <body>
+        <h1>
+            Welcome
+        </h1>
+        <p>click on link.. 
+        </p>
+        <a href="https://www.google.com">CLICK</a>
+    </body>
+</html>

@@ -1,0 +1,74 @@
+<!-- 1.  Create a webpage that applies different styles to elements using pseudo-classes such as 
+:hover for buttons, :focus for form inputs, and :nth-child for styling specific list.  -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        *{
+            font-size: 25px;
+        }
+        input[type="submit"]:hover{
+            background-color: rgb(21, 247, 247);
+            transition: 0.5s;
+        }
+
+        input:focus{
+            background-color: rgb(124, 153, 167);
+        }
+
+        .nthchild li:nth-child(even){
+            background-color: rgb(97, 246, 110);
+        }
+
+        .nthchild li:nth-child(odd){
+            background-color: rgb(205, 179, 88);
+        }
+
+        li{
+            list-style: none;
+        }
+
+
+    </style>
+</head>
+<body>
+    <form>
+        <table align="center" cellpadding="10px">
+
+            <tr>
+                <td><label id="name">Name </label></td>
+                <td><input type="text" id="name" required></td>
+            </tr>
+
+            <tr>
+                <td><label id="phone">Mobile No.</label></td>
+                <td><input type="tel" id="phone" required></td>
+            </tr>
+
+            <tr>
+                <td><label id="pass">Password</label></td>
+                <td><input type="password" id="pass" required></td>
+            </tr>
+            
+            <tr align="center">
+                <td><input type="submit"></td>
+            </tr>
+
+        </table>
+    </form>
+
+        <ul class="nthchild">
+            <li>1</li>
+            <li>2</li>
+            <li>3</li>
+            <li>4</li>
+            <li>5</li>
+        </ul>
+
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!-- 2.  Design a webpage that highlights the first line of a paragraph, enlarges the first letter, 
+and changes background color when text is selected using pseudo-elements. -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        p{
+            font-size: 25px;
+        }
+
+
+        p::first-line {
+            background-color: aquamarine;
+        }
+
+        p::first-letter {
+            background-color: rgb(206, 123, 14);
+            font-size: 50px;
+        }
+
+        p::selection {
+            background-color: rgb(222, 222, 39);
+        }
+    </style>
+</head>
+
+<body>
+    <h1>pseudo-elements.</h1>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis, modi adipisci numquam voluptates voluptas
+        obcaecati earum neque dolor? Sapiente reiciendis nemo aspernatur quis aperiam assumenda maiores aut itaque odit
+        vero?
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque mollitia laborum alias sit, fugiat minima numquam
+        ducimus suscipit iste? Doloremque nemo, repellat iure ad iusto obcaecati praesentium aperiam similique odit!
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus assumenda deserunt, ullam voluptates nemo
+        enim architecto eius quam, ipsam temporibus error eos fuga voluptatum sint molestias saepe amet placeat
+        aspernatur.
+    </p>
+</body>
+
+</html>

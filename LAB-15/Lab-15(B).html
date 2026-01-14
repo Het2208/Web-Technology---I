@@ -1,0 +1,35 @@
+<!-- 3.  WAP to display products stored in array. (B)  -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        
+        let n = parseInt(prompt("Enter a number of product "));
+
+        let product=[];
+      
+
+        for(let i=0 ; i<n ; i++){
+            let Name = prompt("Enter product name ");
+            let Price = prompt("Enter product price ");
+            product.push({Name : Name , Price : Price});
+        }
+
+        for(let i=0 ; i<n ; i++){
+            document.write("Product name : "+product[i].Name);
+            document.write("<br>");
+            document.write("Product price : "+product[i].Price);
+            document.write("<br><br>");
+        }
+
+    </script>
+
+</body>
+</html>

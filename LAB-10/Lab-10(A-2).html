@@ -1,0 +1,81 @@
+<!-- 2.  Create a webpage that changes its background color or layout when viewed on different 
+devices  using  media  queries  (e.g.,  mobile:  max-width  600px,  tablet:  601px–1024px, 
+desktop: 1025px and above).  -->
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+
+        <style>
+            *{
+                margin: 20px;
+                align-items: center;
+                text-align: center;
+            }
+
+            body{
+                background-color: rgb(159, 226, 204);
+            }
+
+            h1{
+                text-align: center;
+            }
+
+            p{
+                border: 2px solid black;
+                font-size: 25px;
+            }
+
+            @media (max-width : 600px){
+                body{
+                    background-color: rgb(203, 203, 87);
+                }
+                p{
+                font-size: 35px;
+                }
+            }
+
+            @media ((min-width : 601px) and (max-width : 1024px)){
+                body{
+                    background-color: rgb(224, 117, 117);
+                }
+                p{
+                    font-size: 35px;
+                    background-color: rgb(162, 232, 208);
+                }
+            }
+
+            @media (min-width : 1025px){
+                body{
+                    background-color: lightblue;
+                }
+                p{
+                    font-size: 25px;
+                    background-color: lightgray;
+                }
+            }
+            
+        </style>
+
+    </head>
+    <body>
+        <h1>Media</h1>
+
+        <p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vitae
+            natus mollitia, sapiente dolorum quia, deleniti unde cupiditate
+            labore dolor ut omnis consectetur pariatur officia explicabo alias
+            nihil a eveniet hic!
+        </p>
+
+        <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+            Accusantium quidem quia dolor. Deserunt, provident quaerat harum
+            adipisci delectus vel veritatis dolores distinctio dolorem officiis!
+            Explicabo tempora quae vero perferendis minus.
+        </p>
+    </body>
+</html>

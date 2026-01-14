@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Float Layout</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    .page {
+      background-color: lightblue;
+      padding: 5px;
+    }
+
+    .header {
+      background-color: rgb(141, 10, 167);
+      padding: 5px;
+      margin: 5px;
+    }
+
+    .content {
+      background-color: rgb(217, 255, 0);
+      margin: 5px;
+      overflow: hidden;
+      padding: 10px;
+    }
+
+    .entry {
+      float: left;
+      width: 55%;
+    }
+
+    .entry div {
+      background-color: black;
+      margin: 5px 0;
+      padding: 5px;
+    }
+
+    .sidebar {
+      float: right;
+      width: 40%;
+      background-color: black;
+      padding: 10px;
+      height: 120px;
+    }
+
+    .foot {
+      background-color: blue;
+      padding: 5px;
+      margin: 5px;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <p>Page</p>
+
+    <div class="header">
+      <p>Header</p>
+    </div>
+
+    <div class="content">
+      <p>Content</p>
+
+      <div class="entry">
+        <div class="entry1"><p>Entry</p></div>
+        <div class="entry2"><p>Entry</p></div>
+        <div class="entry3"><p>Entry</p></div>
+      </div>
+
+      <div class="sidebar">
+        <p>Sidebar</p>
+      </div>
+    </div>
+
+    <div class="foot">
+      <p>© Darshan University - Rajkot</p>
+    </div>
+  </div>
+</body>
+</html>

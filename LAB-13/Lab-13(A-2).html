@@ -1,0 +1,38 @@
+<!-- 2. WAP in JavaScript to prime number between the given range of number. (A) -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var n1=parseInt(prompt("Enter a number 1"));
+        var n2=parseInt(prompt("Enter a number 2"));
+
+        for(var i=n1 ; i<=n2 ; i++){
+            prime(i);
+        }
+
+        function prime(n1){
+            var flag=1;
+            if(n1<2){
+                flag=0;
+            }
+            else{
+                for(var i=2 ; i<n1 ; i++){
+                    if(n1%i == 0){
+                        flag=0; 
+                        break;
+                    }
+                }
+            }
+            if(flag==1){
+                document.write(n1+" ");
+            }
+        }
+    </script>
+</body>
+</html>

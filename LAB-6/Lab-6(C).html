@@ -1,0 +1,72 @@
+<!-- 5. Create a feedback form where minlength, maxlength, min, and max attributes are used 
+to control input length and numerical value range.  -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback Form</title>
+</head>
+<body>
+  <h2 align="center">Feedback Form</h2>
+
+  <form>
+    <fieldset>
+      <legend><h2>Feedback Details</h2></legend>
+      <table align="center"cellpadding="8" cellspacing="0">
+        <tr>
+          <td><label for="name">Name:</label></td>
+          <td>
+            <input type="text" id="name" name="name" 
+                   required minlength="3" maxlength="30"
+                   placeholder="Enter your name">
+          </td>
+        </tr>
+
+        <tr>
+          <td><label for="email">Email:</label></td>
+          <td>
+            <input type="email" id="email" name="email"
+                   required maxlength="50"
+                   placeholder="Enter your email">
+          </td>
+        </tr>
+
+        <tr>
+          <td><label for="age">Age:</label></td>
+          <td>
+            <input type="number" id="age" name="age"
+                   required min="18" max="60"
+                   placeholder="18–60">
+          </td>
+        </tr>
+
+        <tr>
+          <td><label for="rating">Rate our service (1–5):</label></td>
+          <td>
+            <input type="number" id="rating" name="rating"
+                   required min="1" max="5">
+          </td>
+        </tr>
+
+        <tr>
+          <td><label for="message">Feedback:</label></td>
+          <td>
+            <textarea id="message" name="message" rows="4" cols="30"
+                      required minlength="10" maxlength="200"
+                      placeholder="Write your feedback (10–200 characters)">
+            </textarea>
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="2" align="center">
+            <input type="submit" value="Submit">
+          </td>
+        </tr>
+      </table>
+    </fieldset>
+  </form>
+</body>
+</html>

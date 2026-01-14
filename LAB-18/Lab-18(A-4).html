@@ -1,0 +1,36 @@
+<!-- . Demonstrate the spread operator. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        arr1 = ["apple", "banana", "cherry"];
+
+        document.write("Array 1 -> fruits<br>");
+        for(let item in arr1){
+            document.write(arr1[item] + " ");
+        }
+       
+        arr2 = ["tomato", "potato", "cabbage"];
+
+        document.write("<br>Array 2 -> vegetables<br>");
+        for(let item in arr2){
+            document.write(arr2[item] + " ");
+        }
+
+        document.write("<br>Array 3 -> Fruit and vegetable array combine<br>");
+        arr3 = [...arr1,...arr2];
+
+        for(let item in arr3){
+            document.write(arr3[item] + " ");
+        }
+
+    </script>
+</body>
+</html>
+</html>

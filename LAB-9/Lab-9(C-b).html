@@ -1,0 +1,57 @@
+<!-- 4 .  Create animation similar to screen saver -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Screensaver</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: #000;
+      overflow: hidden;
+    }
+
+    .ball {
+      position: absolute;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      opacity: 0.8;
+      animation: moveX 6s linear infinite alternate,
+                 moveY 4s linear infinite alternate,
+                 colorChange 5s linear infinite;
+    }
+
+    .ball:nth-child(1) { top: 10%; left: 10%; }
+    .ball:nth-child(2) { top: 50%; left: 30%; animation-duration: 8s, 6s, 7s; }
+    .ball:nth-child(3) { top: 20%; left: 70%; animation-duration: 7s, 5s, 6s; }
+    .ball:nth-child(4) { top: 70%; left: 40%; animation-duration: 9s, 7s, 8s; }
+
+    @keyframes moveX {
+      0%   { transform: translateX(0); }
+      100% { transform: translateX(80vw); }
+    }
+
+    @keyframes moveY {
+      0%   { transform: translateY(0); }
+      100% { transform: translateY(80vh); }
+    }
+
+    @keyframes colorChange {
+      0%   { background: red; }
+      25%  { background: yellow; }
+      50%  { background: lime; }
+      75%  { background: cyan; }
+      100% { background: magenta; }
+    }
+  </style>
+</head>
+<body>
+  <div class="ball"></div>
+  <div class="ball"></div>
+  <div class="ball"></div>
+  <div class="ball"></div>
+</body>
+</html>

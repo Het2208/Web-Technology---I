@@ -1,0 +1,41 @@
+<!-- 2. Design a webpage that applies common styles to multiple elements using the group 
+selector (h1, p), universal selector (*), and descendant selector (div p).  -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        *{
+            background-color: blueviolet;
+  
+        }
+
+        h1,p{
+            background-color: rgb(99, 224, 129);
+        }
+
+        .class1 p{
+            background-color: rgb(99, 224, 129);
+            text-align: center;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <h1>This is header tag in group selector</h1> </br>
+    <p>This is peragraph tag in group selector</p>
+
+
+    <div class="class1">
+        <p>peragraph tag in descendant selector</p>
+    </div>
+
+</body>
+</html>

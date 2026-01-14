@@ -1,0 +1,28 @@
+<!-- 5.  Write a JavaScript that uses a loop that searches a word in sentence held in an array, returning the index of the word. (C) -->
+    <script>
+        var n = parseInt(prompt("Enter a size of array"));
+        let arr= new Array(n);
+
+        
+        for(let i=0;i<n;i++){
+            arr[i] = prompt("Enter a word "+(i+1));
+        }
+
+        let searchWord = prompt("Enter the word to search:");
+        let index = -1;
+
+        for(let i=0;i<n;i++){
+            if(arr[i] === searchWord){
+                index = i;
+                break;
+            }
+        }
+
+        if(index !== -1){
+            document.write("The word "+searchWord+" was found at index: "+index);
+        }else{
+            document.write("The word "+searchWord+" was not found in the array.");
+        }
+
+
+    </script>

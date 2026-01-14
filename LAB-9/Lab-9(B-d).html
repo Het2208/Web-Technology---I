@@ -1,0 +1,34 @@
+<!-- 2.  Write an HTML snippet with CSS for following effects: (B) 
+d. Change background color to yellow when user select particular text  -->
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+
+        <style>
+            p{
+                font-size: 25px;
+                margin: 20px;
+            }
+            p::selection{
+                background-color: yellow;   
+            }
+        </style>
+    </head>
+    <body>
+        <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptas
+            fugit soluta ducimus suscipit, totam quibusdam cupiditate sint unde
+            repudiandae veniam cum dolores voluptate? Officiis veniam, fugiat
+            facilis exercitationem et enim.
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis
+            laboriosam provident sint officiis soluta, assumenda, cupiditate
+            pariatur placeat tenetur officia sit alias aut quo illo molestiae.
+            Voluptates asperiores ullam illo!
+        </p>
+
+    </body>
+</html>

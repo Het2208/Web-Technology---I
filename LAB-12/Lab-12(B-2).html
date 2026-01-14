@@ -1,0 +1,30 @@
+<!-- 5. WAP in JavaScript to check whether the given number is palindrome or not.(B) -->
+
+<doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var num = parseInt(prompt("Enter a number to check if it's a palindrome"));
+
+        var reversed = 0;
+        var original = num;
+
+        while (num!=0 ) {
+            var digit = num % 10;
+            reversed = reversed * 10 + digit;
+            num = Math.floor(num / 10);
+        }
+        if (original == reversed) {
+            alert(original + " is a palindrome.");
+        } 
+        else {
+            alret(original + " is not a palindrome.");
+        }
+    </script>
+</body>
+</html>

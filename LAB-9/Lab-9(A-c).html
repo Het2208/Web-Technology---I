@@ -1,0 +1,47 @@
+<!-- 1.  Write HTML, CSS3 code for following animation effects.(A) 
+c. put delay of 2s in the animation. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        div{
+            animation-name: LTR;
+            animation-duration: 5s;
+            animation-delay: 2s;
+            background-color: aqua;
+            height: 50px;
+            width: 50px;
+        }
+        @keyframes LTR{
+            25%{
+                margin-left: 100px;
+                margin-top: 0px;
+            }
+            50%{
+                margin-left: 100px;
+                margin-top: 100px;
+            }
+            75%{
+                margin-top: 100px;
+                margin-left: 0px;
+            } 
+            100%{
+                margin-left: 0px;
+                margin-top: 0px;
+            }
+        }
+
+
+    </style>
+</head>
+<body>
+    <div>
+
+    </div>
+</body>
+</html>

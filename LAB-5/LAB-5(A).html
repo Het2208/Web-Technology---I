@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>  
+    <fieldset>  
+    <legend><H1>Student registration</H1></legend>
+    <table align="center" cellpadding="9px">   
+
+        <tr align="center">
+        <td><label id="Fullname">Full Name </label></td>
+        <td><input type="text" name="Fullname" id="Fullname" placeholder="Enter Your Name" required></td>
+        </tr>
+
+        <tr align="center">
+        <td><label id="Email">Email </label></td>
+        <td><input type="email" name="Email" id="Email" placeholder="Enter Your Email" required></td>
+        </tr>
+
+        <tr align="center">
+        <td><label id="mobile">Mobile No</label></td>
+        <td><input type="number" id="mobile" placeholder="Enter Your Mobile no" pattern="[0-9]{10}" required></td>
+        </tr>
+
+        <tr align="center">
+        <td><Label id="address">Address</Label></td>
+        <td><textarea id="address" name="address" rows="4" placeholder="Enter address" required></textarea></td>
+        </tr>
+
+        <tr align="center">
+        <td><label id="nationaity">Nationality</label></td>
+        <td><input type="text" name="nationaity" id="nationaity" placeholder="Enter Your nationaity" required></td>
+        </tr>
+
+        <tr align="center">
+        <td><label id="dob">Date of birth</label></td>
+        <td><input type="Date"id="dob" name="dob" required>
+        </tr>
+
+        <tr align="center">
+        <td><label id="Gender" required>Gender</label></td>
+        <td><input type="radio" id="Gender" name="male"required>male
+            <input type="radio" id="Gender" name="male"required>Female
+        </td>
+        </tr>
+        
+        <tr align="center">
+            <td><label id="degree">Higest Degree</label></td>
+            <td><select id ="degree" required>
+                <option value="" disabled selected>Select Degree</option>
+                <option name="degree" value="B.tech">B.tech></option>
+                <option name="degree" value="BSC">BSC></option>
+                <option name="degree" value="BCA">BCA></option>
+                <option name="degree" value="Diploma">Diploma></option>
+                </option>
+            </select></td>
+        </tr>
+
+        <tr align="center">
+        <td><label id="cpi">CPI</label></td>
+        <td><input type="number" name="cpi" id="cpi" placeholder="Enter Your CPI" required></td>
+        </tr>
+
+        <tr align="center">
+        <td><label id="university">University</label></td>
+        <td><input type="text" name="university"id="university" placeholder="Enter Your University" required></td>
+        </tr>
+
+        <tr align="center">
+        <td><label id="passyear">Passing Year</label></td>
+        <td><select id ="passyear" required>
+                <option value="" disabled selected>Select Passing Year</option>
+                <option name="passyear" value="2025">2025></option>
+                <option name="passyear" value="2024">2024></option>
+                <option name="passyear" value="2023">2023></option>
+                <option name="passyear" value="2022">2022></option>
+                </option>
+            </select></td>
+        </tr>
+
+        <tr align="center">
+            <td align="Right"><input type="submit" value="Submit"></td>
+            <td><input type="reset" value="Reset"></td>
+        </tr>
+    </table>
+    </fieldset>
+ </form>
+</body>
+</html>

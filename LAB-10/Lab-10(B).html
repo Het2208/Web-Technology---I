@@ -1,0 +1,75 @@
+<!-- 3 .  Design a webpage where font size and image dimensions adjust based on screen width 
+using media queries to improve readability on all devices. -->
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <style>
+            *{
+                margin: 20px;
+            }
+            h1{
+                text-align: center;
+            }
+            p{
+                font-size: 25px;
+            }
+            img{
+                margin-left: 500px;
+                width: 500px;
+                height: 500px;
+            }
+
+            @media (max-width : 600px){
+                p{
+                font-size: 35px;
+                background-color: lightcoral;
+                }
+                img{
+                    margin-left: 150px;
+                    width: 300px;
+                    height: 300px;
+                }
+            }
+
+            @media ((min-width : 601px) and (max-width : 1024px)){
+                p{
+                    font-size: 30px;
+                    background-color: rgb(162, 232, 208);
+                }
+                img{
+                    margin-left: 250px;
+                    width: 400px;
+                    height: 400px;
+                }
+            }
+
+            @media (min-width : 1025px){
+                p{
+                    font-size: 25px;
+                    background-color: lightgray;
+                }
+                img{
+                width: 500px;
+                height: 500px;
+                }
+            }
+        </style>
+    </head>
+
+    <body>
+        <h1>Font & Image Adjust</h1>
+
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus
+            eum error dignissimos nihil excepturi quae dolore aspernatur,
+            eveniet magni nemo in ad modi amet magnam earum nobis vitae, quam
+            animi.
+        </p>
+
+        <img src="../Treak&Talk/ASSET/2-Mountain-site/Ladakh/1-ladakh-front.png"
+            alt="Photo">
+    </body>
+</html>

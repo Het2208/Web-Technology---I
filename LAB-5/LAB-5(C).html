@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account</title>
+</head>
+<body>
+<form>
+    <fieldset>  
+    <legend><h1>Create Account</h1></legend>
+    <table border="0" cellpadding="15" cellspacing="0" align="center">
+
+        <tr>
+            <td><label for="firstname">First name *</label></td>
+            <td><input type="text" id="firstname" name="firstname" placeholder="enter your first name"></td>
+            <td><label for="lastname">Last name</label></td>
+            <td><input type="text" id="lastname" name="lastname" placeholder="enter your last name"></td>
+        </tr>
+
+        <tr>
+            <td><label for="email">Email *</label></td>
+            <td><input type="email" id="email" name="email" placeholder="enter your email"size ="50"></td>
+            <td></td>
+            <td></td>
+        </tr>
+
+        <tr>
+            <td><label for="password">Password *</label></td>
+            <td><input type="password" id="password" name="password" placeholder="enter your password"></td>
+            <td><label for="confirmpassword">Confirm Password *</label></td>
+            <td><input type="password" id="confirmpassword" name="confirmpassword" placeholder="enter your password again"></td>
+        </tr>
+
+        <tr>
+            <td>Gender:</td>
+            <td>
+                <label><input type="radio" name="gender" value="male"> Male</label>
+                <label><input type="radio" name="gender" value="female"> Female</label>
+            </td>
+            <td>Hobbies:</td>
+            <td>
+                <label><input type="checkbox" name="hobby" value="music"> Music</label>
+                <label><input type="checkbox" name="hobby" value="sports"> Sports</label>
+                <label><input type="checkbox" name="hobby" value="travel"> Travel</label>
+                <label><input type="checkbox" name="hobby" value="movies"> Movies</label>
+            </td>
+        </tr>
+
+        <tr>
+            <td><label for="sourceincome">Source of Income</label></td>
+            <td>
+                <select id="sourceincome" name="sourceincome">
+                    <option>Employed</option>
+                    <option>Business</option>
+                    <option>Self Employed</option>
+                </select>
+            </td>
+            <td><label for="income">Income</label></td>
+            <td>
+                <input type="range" id="income" name="income" min="0" max="100000" value="20000">
+                <output>20K</output>
+            </td>
+        </tr>
+
+        <tr>
+            <td><label for="profilepic">Upload Profile Picture</label></td>
+            <td><input type="file" id="profilepic" name="profilepic"></td>
+            <td><label for="age">Age</label></td>
+            <td><input type="number" id="age" name="age" value="18"></td>
+        </tr>
+
+        <tr>
+            <td><label for="bio">Bio</label></td>
+            <td><textarea id="bio" name="Bio" rows="7" cols="30"></textarea></td>
+            <td></td>
+            <td></td>
+        </tr>
+
+        <tr>
+            <td></td>
+            <td align="right" colspan="3"><input type="submit" value="Create"></td>
+        </tr>
+    </table>
+    </fieldset>
+</form>
+</body>
+</html>

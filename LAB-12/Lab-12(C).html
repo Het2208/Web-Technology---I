@@ -1,0 +1,28 @@
+<!-- 6. WAP in JavaScript to check whether the given number is Armstrong or not.(C)  -->
+
+<script>
+function isArmstrong(num) {
+    let sum = 0;
+    let temp = num;
+    const digits = num.toString().length;
+    while (temp > 0) {
+        let digit = temp % 10;
+        sum += Math.pow(digit, digits);
+        temp = Math.floor(temp / 10);
+    }
+    return sum === num;
+}
+
+const input = prompt("Enter a number:");
+const number = parseInt(input);
+
+if (!isNaN(number)) {
+    if (isArmstrong(number)) {
+        alert(number + " is an Armstrong number.");
+    } else {
+        alert(number + " is not an Armstrong number.");
+    }
+} else {
+    alert("Invalid input.");
+}
+</script>

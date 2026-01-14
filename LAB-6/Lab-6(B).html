@@ -1,0 +1,66 @@
+<!-- 4. Design a registration form that uses type="email", type="number" and pattern 
+attributes to validate email format, number ranges, and custom patterns (e.g., 
+password rules). -->
+
+<!-- 2. Develop  a  contact  form  using  HTML5  form  elements  such  as  <input  type="email">, 
+<input type="tel">, <input type="date">, and <textarea>.  -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1 align="center">HTML 5 Form 1</h1>
+    </header>
+    <main>
+        <form>
+            <fieldset>
+                <legend><h1>Personal Detail</h1></legend>
+                <table align="center" cellpadding="10"> 
+
+                <tr>
+                    <td><label id="name" value="name">Enter Full Name</label></td>
+                    <td><input type="text" id="name" value="name" required pattern="^[A-Z a-z]{2,50}"></td>
+                </tr>
+
+                <tr>
+                    <td><label id="Userid" value="Userid">Enter User id</label></td>
+                    <td><input type="text" id="Userid" placeholder="User Id" required pattern="^[A-Z a-z 0-9 _]{2,16}$"</td>
+                </tr>
+
+                <tr>
+                    <td><label id="email" value="email">Enter Email</label></td>
+                    <td><input type="email" id="email" placeholder="email" required></td>
+                </tr>
+                
+                <tr>
+                    <td><label id="tel" value="tel">Mobile No</label></td>
+                    <td><input type="tel" id="tel" placeholder="Number" required pattern="^[0-9]{9}$"></td>
+                </tr>
+
+                <tr>
+                    <td><label id="DATE" value="DATE">Date</label></td>
+                    <td><input type="date" id="DATE" required></td>
+                </tr>
+
+                <tr>
+                <td><label for="bio">Bio</label></td>
+                <td><textarea id="bio" name="Bio" rows="7" cols="30" required></textarea></td>
+                <td></td>
+                <td></td>
+                </tr>
+
+                <tr>
+                    <td><input type="submit" value="submit"></td>
+                    <td><input type="reset" value="reset"></td>
+                </tr>
+                </table>
+            </fieldset>
+        </form>
+    </main>
+</body>
+</html>
